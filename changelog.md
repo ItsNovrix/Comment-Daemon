@@ -1,5 +1,11 @@
 # 🚀 Changelog for Comment Daemon
 
+## v0.0.16
+
+* Updated app to latest Devvit release (0.15.7).
+
+---
+
 ## v0.0.15
 
 * Updated app to latest Devvit release (0.15.3).
