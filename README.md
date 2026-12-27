@@ -229,9 +229,9 @@ Track upcoming features, planned updates, and known issues for all my Devvit app
 
 # 🚀 Changelog
 
-**Latest Version:** v0.0.16
+**Latest Version:** v0.0.17
 
-* Updated app to latest Devvit release (0.15.7).
+* Updated app to latest Devvit release (0.15.9).
 
 For the full changelog, please visit the Comment Daemon [GitHub](https://github.com/ItsNovrix/Comment-Daemon).
 
